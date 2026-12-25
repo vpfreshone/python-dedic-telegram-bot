@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- Custom: Dedic Bot ---
+*.db
+*.sqlite
+*.sqlite3
+dedics.txt
+data/dedics.txt
+bot_errors.log
